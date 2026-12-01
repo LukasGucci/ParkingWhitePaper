@@ -8,9 +8,9 @@ const config = {
   future: {},
 
   url: 'https://LukasGucci.github.io',
-  baseUrl: '/TuesdayClass/',
+  baseUrl: '/ParkingWhitePaper/',
   organizationName: 'LukasGucci',
-  projectName: 'TuesdayClass',
+  projectName: 'ParkingWhitePaper',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
