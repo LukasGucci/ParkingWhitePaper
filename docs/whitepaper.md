@@ -6,12 +6,13 @@ hide_table_of_contents: true
 description: "A white paper proposing the Isla Vista Mobility District (IVMD) to address parking congestion and safety in Isla Vista through residential permits, virtual meters, LPR enforcement, and UCSB overnight lot collaboration."
 ---
 
-# [Insert White Paper Title Here]
+# The Isla Vista Mobility District: Parking Reimagined
 
 <div className="byline">
-  <span>**Author Name 1**<br/>UC Santa Barbara</span>
-  <span>**Author Name 2**<br/>UC Santa Barbara</span>
-  <span>**Author Name 3**<br/>UC Santa Barbara</span>
+  <span>**Lukas Gucci**<br/>UC Santa Barbara</span>
+  <span>**Allayssa Ferrer**<br/>UC Santa Barbara</span>
+  <span>**Serenity Nunez**<br/>UC Santa Barbara</span>
+  <span>**Logan Resendez**<br/>UC Santa Barbara</span>
 </div>
 
 ## 1. Executive Summary {#executive-summary}
