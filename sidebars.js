@@ -17,7 +17,7 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
+      id: 'iv-parking',
       label: 'Defending our Home',
       className: 'sidebar-paper-title',
     },
