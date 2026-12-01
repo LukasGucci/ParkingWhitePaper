@@ -41,16 +41,16 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/zombie.svg',
+      image: 'img/logo.svg',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'Vonnegut Research Series.',
+        title: 'Isla Vista Mobility District',
         logo: {
-          alt: 'Series mark',
-          src: 'img/palm.svg',
+          alt: 'Parking logo on shield.',
+          src: 'img/logo.svg',
         },
         items: [
           {
