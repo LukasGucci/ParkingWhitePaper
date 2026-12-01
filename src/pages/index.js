@@ -28,7 +28,7 @@ export default function Home() {
  
         <div className="byline">
           <span><strong>Lukas Gucci</strong><br/>UC Santa Barbara</span>
-          <span><strong>Allayssa Ferrer/strong><br/>UC Santa Barbara</span>
+          <span><strong>Allayssa Ferrer</strong><br/>UC Santa Barbara</span>
           <span><strong>Serenity Nunez</strong><br/>UC Santa Barbara</span>
           <span><strong>Logan Resendez</strong><br/>UC Santa Barbara</span>
         </div><br />
