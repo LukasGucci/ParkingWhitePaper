@@ -3,7 +3,7 @@
 const config = {
   title: 'Vonnegut Research Series.',
   tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/zombie.svg',
+  favicon: 'img/logoInverse.svg',
 
   future: {},
 
