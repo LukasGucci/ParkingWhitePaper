@@ -14,18 +14,18 @@
   --paper-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --paper-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
   --paper-ink: #1c1e21;
-  --paper-muted: #606770;
-  --paper-rule: #e3e3e3;
-  --paper-inset: #f5f6f7;
-  --paper-accent: var(--ifm-color-primary);
+  --paper-muted: #5a626a;
+  --paper-rule: #d8dee4;
+  --paper-inset: #f4f7fa;
+  --paper-accent: #2E6F73;
  
-  --ifm-color-primary: #2563eb;
-  --ifm-color-primary-dark: #1554e0;
-  --ifm-color-primary-darker: #1350d4;
-  --ifm-color-primary-darkest: #1042ae;
-  --ifm-color-primary-light: #3e75ed;
-  --ifm-color-primary-lighter: #4a7eee;
-  --ifm-color-primary-lightest: #7098f2;
+  --ifm-color-primary: #2B4C6F;
+  --ifm-color-primary-dark: #264464;
+  --ifm-color-primary-darker: #24405e;
+  --ifm-color-primary-darkest: #1e354e;
+  --ifm-color-primary-light: #30547a;
+  --ifm-color-primary-lighter: #325880;
+  --ifm-color-primary-lightest: #3b6896;
  
   --ifm-font-family-base: var(--paper-serif);
   --ifm-heading-font-family: var(--paper-serif);
