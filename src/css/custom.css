@@ -1,24 +1,24 @@
 /**
- * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
- * with the Docusaurus presets. I've added the paper variables to give you more control over the
- * look of your document. Experiment with the different variables to see what happens.
+ * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables
+ * control Docusaurus presets, while the "--paper-*" variables customize the
+ * white paper typography, spacing, and Isla Vista Mobility District palette.
  */
-
-/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
 
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
-/* You can play around with the color scheme and fonts in this section of the document */
-
 :root {
+  /* White paper custom tokens */
   --paper-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --paper-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
   --paper-ink: #1c1e21;
   --paper-muted: #5a626a;
   --paper-rule: #d8dee4;
   --paper-inset: #f4f7fa;
-  --paper-accent: #2E6F73;
- 
+  --paper-navy: #2B4C6F;
+  --paper-teal: #2E6F73;
+  --paper-accent: var(--paper-teal);
+
+  /* Primary brand palette (Navy #2B4C6F) */
   --ifm-color-primary: #2B4C6F;
   --ifm-color-primary-dark: #264464;
   --ifm-color-primary-darker: #24405e;
@@ -26,91 +26,139 @@
   --ifm-color-primary-light: #30547a;
   --ifm-color-primary-lighter: #325880;
   --ifm-color-primary-lightest: #3b6896;
- 
+
+  /* Typography */
   --ifm-font-family-base: var(--paper-serif);
   --ifm-heading-font-family: var(--paper-serif);
   --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
- 
+
+  /* Page, Navbar, and Footer colors */
   --ifm-font-color-base: var(--paper-ink);
-  --ifm-background-color: #00CEC8;
-  --ifm-navbar-background-color: #00CEC8;
-  --ifm-footer-background-color: #1c1e21;
- 
-/** 
-  * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
-  * The rem ("root em") values are multipliers. Here's how to interpret them: the font size for heading 1 is twice as large as the
-  * base font. 
-  */
- 
+  --ifm-background-color: #ffffff;
+  --ifm-navbar-background-color: #2B4C6F;
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: #cbd5e1;
+  --ifm-footer-background-color: #1e354e;
+
+  /* Type scale */
   --ifm-line-height-base: 1.75;
   --ifm-font-size-base: 17px;
-  --ifm-h1-font-size: 2rem;
+  --ifm-h1-font-size: 2.1rem;
   --ifm-h2-font-size: 1.5rem;
   --ifm-h3-font-size: 1.2rem;
   --ifm-heading-font-weight: 600;
   --ifm-heading-line-height: 1.3;
 }
- 
-/* Docusaurus allows you to automatically switch to dark mode, so all the nerds can read in their preferred color scheme. This sets the colors for all these elements. */
- 
+
+/* Dark mode overrides */
 [data-theme='dark'] {
-  --paper-ink: #e3e3e3;
-  --paper-muted: #a8abb0;
-  --paper-rule: #3a3b3d;
-  --paper-inset: #2a2b2d;
-  --ifm-color-primary: #60a5fa;
-  --ifm-color-primary-dark: #3e92f9;
-  --ifm-color-primary-darker: #2e89f8;
-  --ifm-color-primary-darkest: #076deb;
-  --ifm-color-primary-light: #82b8fb;
-  --ifm-color-primary-lighter: #92c1fc;
-  --ifm-color-primary-lightest: #c5defd;
-  --ifm-background-color: #1b1b1d;
-  --ifm-navbar-background-color: #1b1b1d;
-  --ifm-footer-background-color: #242526;
+  --paper-ink: #e3e6ea;
+  --paper-muted: #a4abb3;
+  --paper-rule: #343a40;
+  --paper-inset: #23272b;
+  --paper-accent: #4db6ac;
+
+  --ifm-color-primary: #7fb3e6;
+  --ifm-color-primary-dark: #63a3e1;
+  --ifm-color-primary-darker: #559bde;
+  --ifm-color-primary-darkest: #2f82d4;
+  --ifm-color-primary-light: #9bc3eb;
+  --ifm-color-primary-lighter: #a9cbee;
+  --ifm-color-primary-lightest: #d2e4f6;
+
+  --ifm-background-color: #181a1d;
+  --ifm-navbar-background-color: #1e354e;
+  --ifm-footer-background-color: #121417;
   --ifm-font-color-base: var(--paper-ink);
 }
 
-/* Formatting rules for the byline */
+/* Navbar text, links, and mobile/theme icons on the #2B4C6F header */
+.navbar__title,
+.footer__title {
+  font-family: var(--paper-sans);
+  font-weight: 600;
+}
 
+.navbar__title,
+.navbar__link,
+.navbar__toggle,
+.navbar button[class*='toggleButton'] {
+  color: #ffffff;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: #cbd5e1;
+}
+
+/* Byline styling below the main title */
 .byline {
   display: flex;
   flex-wrap: wrap;
   gap: 2.5rem;
   font-family: var(--paper-sans);
   font-size: 0.92rem;
-  line-height: 1.4;
+  line-height: 1.45;
+  padding: 0.9rem 1.1rem;
+  margin: 1rem 0 1.75rem;
+  background: var(--paper-inset);
+  border-left: 3px solid var(--paper-teal);
+  border-radius: 4px;
 }
 
-/* Sets the fonts for the navbar and footer titles as the defaut san serif font */
-
-.navbar__title,
-.footer__title {
-  font-family: var(--paper-sans);
-}
-
-/* Gets rid of the silly icons with the admonitions. If you'd like them to come back, just delete it. */
-
+/* Removes default admonition icons */
 .theme-admonition [class*='admonitionIcon'] {
   display: none;
 }
 
-/* Makes the content fill its container, which is set by the article rule below */
-
+/* Full-width markdown container inside the article column */
 .markdown {
   max-width: 100%;
 }
 
-/* Draws a rule and adds space above each new section heading */
-
+/* Section headings with subtle divider rule */
 .markdown h2 {
   margin-top: 2.75rem;
-  padding-top: 0.25rem;
+  padding-top: 0.5rem;
   border-top: 1px solid var(--paper-rule);
+  color: var(--ifm-color-primary);
 }
 
-/* Establishes the formatting for the footnotes. */
+.markdown h3 {
+  color: var(--paper-accent);
+}
 
+/* Clean academic table styling */
+.markdown table {
+  font-family: var(--paper-sans);
+  font-size: 0.95rem;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.25rem 0 0.5rem;
+}
+
+.markdown table th {
+  background-color: var(--paper-navy);
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+}
+
+.markdown table tr:nth-child(even) {
+  background-color: var(--paper-inset);
+}
+
+/* Table & Figure captions (<p><strong>Fig. 1.</strong> ...</p>) */
+.markdown img + p,
+.markdown table + p {
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  color: var(--paper-muted);
+  margin-top: 0.45rem;
+  margin-bottom: 1.75rem;
+}
+
+/* Footnotes / References */
 .footnotes {
   margin-top: 3rem;
   padding-top: 1rem;
@@ -119,14 +167,11 @@
   color: var(--paper-muted);
 }
 
-/* Makes the TOC a little more elegant by including a hover effect */
-
+/* Sidebar hover and paper title styling */
 .theme-doc-sidebar-menu .menu__link:hover {
   background: var(--paper-inset);
   color: var(--paper-ink);
 }
-
-/* Reformats the title from the Docusaurus defaults to de-emphasize its importance */
 
 .sidebar-paper-title > .menu__link {
   background: transparent;
@@ -141,8 +186,7 @@
   border-bottom: 1px solid var(--paper-rule);
 }
 
-/* Allows you to print the document as a nice PDF */
-
+/* Print-friendly PDF layout */
 @media print {
   .navbar,
   .theme-doc-sidebar-container,
@@ -154,8 +198,6 @@
   .theme-back-to-top-button {
     display: none;
   }
-
-  /* Some stylistic fixes that override the Docusaurus defaults. */
 
   .main-wrapper,
   article {
@@ -170,7 +212,4 @@
   a {
     color: inherit;
   }
-
-  };
-  
-
+}
