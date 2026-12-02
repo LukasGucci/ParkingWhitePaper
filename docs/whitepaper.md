@@ -198,14 +198,14 @@ The IVMD will replace unmanaged street parking with a capped, tiered residential
 
 <p><strong>Table 2.</strong> Curbside access and pricing.</p>
 
-To prevent densely occupied student houses from monopolizing neighborhood curbs, residential permits are strictly capped at two vehicles per household. The sharp price escalation from Tier 1 to Tier 2 creates a financial incentive for roommates to coordinate and reserve permits for those who genuinely rely on a vehicle for commuting to work or other far-away destinations on a regular basis. Rather than using coin-operated parking meters, signposts will be installed on blocks with a QR-code and zone-ID (as seen in Fig. 7) to allow guests to register their license plate and pay for parking on their phone. To prevent long-term vehicle storage on public streets, all parked vehicles will also be subject to a 72-hour maximum dwell limit.
-
 <figure id = "sign">
 
 ![Pay-by-phone curbside parking sign in Washington D.C.](/img/signpost.jpg)
 
 <figcaption><strong>Fig. 7.</strong> Pay-by-phone curbside parking in Washington D.C. [13]. (Photo by Daquella Manera via Flickr, CC BY 2.0)</figcaption>
 </figure>
+
+To prevent densely occupied student houses from monopolizing neighborhood curbs, residential permits are strictly capped at two vehicles per household. The sharp price escalation from Tier 1 to Tier 2 creates a financial incentive for roommates to coordinate and reserve permits for those who genuinely rely on a vehicle for commuting to work or other far-away destinations on a regular basis. Rather than using coin-operated parking meters, signposts will be installed on blocks with a QR-code and zone-ID (as seen in Fig. 7) to allow guests to register their license plate and pay for parking on their phone. To prevent long-term vehicle storage on public streets, all parked vehicles will also be subject to a 72-hour maximum dwell limit.
 
 While some residents may initially resist restrictions on bringing cars to IV, our survey data indicates a solid baseline support for household permit limits. As shown in Fig. 8, the results are relatively even, but ultimately 47% of surveyed student-residents agreed to some extent with capping permits at one or two per household, compared to the 39% that disagreed.
 
