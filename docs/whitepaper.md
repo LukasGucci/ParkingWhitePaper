@@ -55,33 +55,37 @@ The imbalance of parking supply and demand spans IV. While car ownership and the
 
 In response to the problem with parking in IV, many residents who cannot afford campus parking permits or housing parking permits due to their financial status or lack of accessibility are forced to park on the street. This results in many vehicles being forced to park illegally and risk being towed or accumulating violation tickets. According to our survey data, a prominent number of student-residents claim to see illegally parked cars frequently with 81.63% of the sample admitted to at least sometimes witnessing illegal parking.
 
-![Bar chart showing how often students see cars parked illegally](/img/illegallyParkedChart.svg)
-
-<p><strong>Fig. 1.</strong> How often students see cars parked illegally.</p>
+<figure>
+  <img src="/img/illegallyParkedChart.svg" alt="Bar chart showing how often students see cars parked illegally" className="chart" />
+  <figcaption><strong>Fig. 1.</strong> How often students see cars parked illegally.</figcaption>
+</figure>
 
 ### Dangers of Parking Illegally {#dangers-of-parking-illegally}
 
 Parking illegally can affect the quality of lives of residents. Due to limited parking space, many drivers resort to parking in front of driveways, blocking driveways, sidewalks, and roads. The public-right of way is not abided by in these areas due to inaccessibility for walking, biking, using a baby stroller, and other mobility devices which rely on these structures for convenient transportation and access. In order to move around these obstructions, residents are putting themselves at risk among oncoming traffic or being forced into blind spots of other vehicles. Additionally, congestion in these areas results in blockage of escape routes and safety items in emergencies, as shown in Fig. 2.
 
-{/* ![Car parked illegally in front of a fire hydrant in IV](/img/fig-2-fire-hydrant.jpg) */}
-
-<p><strong>Fig. 2.</strong> Car parked illegally in front of a fire hydrant in IV.</p>
+<figure>
+  {/* <img src="/img/fig-2-fire-hydrant.jpg" alt="Car parked illegally in front of a fire hydrant in IV" /> */}
+  <figcaption><strong>Fig. 2.</strong> Car parked illegally in front of a fire hydrant in IV.</figcaption>
+</figure>
 
 ### IVCSD Parking Compliance Program {#ivcsd-compliance}
 
 With concern over parking safety and congestion growing, the IVCSD has employed a new parking compliance program in April 2026. According to Noozhawk, within a month of the program, 250 citations were issued—most red curb violations [7]. IVCSD enforces them with the Santa Barbara County Sheriff's Department, with staffing levels falling short on most days to keep pace with the rising daily offenses.
 
-![Bar chart showing student parking experiences in the last year](/img/studentExperiences.svg)
-
-<p><strong>Fig. 3.</strong> Vehicle user experience as a result of parking scarcity in the last year.</p>
+<figure>
+  <img src="/img/studentExperiences.svg" alt="Bar chart showing student parking experiences in the last year" className="chart" />
+  <figcaption><strong>Fig. 3.</strong> Vehicle user experience as a result of parking scarcity in the last year.</figcaption>
+</figure>
 
 ### Impact on Residents and Students {#impact-on-residents}
 
 While IVCSD is countering the influx of vehicles parking on red curbs and blocking driveways and sidewalks, there is a lack of resolution for IV drivers who must utilize vehicles to maintain an academic and work schedule. Noozhawk further reports on an IV resident who expresses that they do not want to bring a car to IV because they do not want to "worry about parking" and provided insight on her housemate who had to "park four blocks away and walk back 30 minutes [7]." For some, utilizing a vehicle is a practical necessity for reasons such as: household needs, off-site jobs, transportation during semester breaks, and off-site education such as Santa Barbara City College commonly partnered with UCSB. Our survey data in Fig. 4 demonstrates the overarching reasons why residents do not bring vehicles to IV, which coincides with the negative experience of residents who bring their vehicle.
 
-![Bar chart showing reasons students do not bring vehicles to Isla Vista](/img/reasonsNoCar.svg)
-
-<p><strong>Fig. 4.</strong> Reasons students do not bring vehicles to Isla Vista.</p>
+<figure>
+  <img src="/img/reasonsNoCar.svg" alt="Bar chart showing reasons students do not bring vehicles to Isla Vista" className="chart" />
+  <figcaption><strong>Fig. 4.</strong> Reasons students do not bring vehicles to Isla Vista.</figcaption>
+</figure>
 
 This demonstrates the lack of consideration towards IV parking for residents who are primarily UCSB students, and introduces the perspective of monitoring the parking traffic and accessibility through budgeting techniques.
 
@@ -130,9 +134,10 @@ Surveyed student car owners reported consistent parking issues and showed prefer
 - 88.4% of car owners would support the creation of a new overnight parking permit, while car owners are split in the middle about limiting parking permits to 1 or 2 people per household.
 - 76.9% disagree with setting up stricter time limits on street parking.
 
-![Bar chart showing average time it takes students to find parking in IV](/img/averageTimePark.svg)
-
-<p><strong>Fig. 5.</strong> How long it takes students to find parking in IV.</p>
+<figure>
+  <img src="/img/averageTimePark.svg" alt="Bar chart showing average time it takes students to find parking in IV" className="chart" />
+  <figcaption><strong>Fig. 5.</strong> How long it takes students to find parking in IV.</figcaption>
+</figure>
 
   </TabItem>
   <TabItem value="pedestrian-experience" label="Pedestrian Experience">
@@ -143,9 +148,10 @@ Surveyed pedestrians reported that parking congestion is a hazard which affects 
 - 73.9% have seen cars parked illegally in IV, and 73.9% also believe that illegally parked cars are at least a moderate safety hazard (Fig. 6).
 - 52.3% of pedestrians agree about limiting parking permits to 1 or 2 people per household.
 
-![Bar chart showing how much of a hazard pedestrians consider illegally parked cars](/img/hazard.svg)
-
-<p><strong>Fig. 6.</strong> Pedestrian perceived risk from illegally parked cars.</p>
+<figure>
+  <img src="/img/hazard.svg" alt="Bar chart showing how much of a hazard pedestrians consider illegally parked cars" className="chart" />
+  <figcaption><strong>Fig. 6.</strong> Pedestrian perceived risk from illegally parked cars.</figcaption>
+</figure>
 
   </TabItem>
 </Tabs>
@@ -182,15 +188,17 @@ The IVMD will replace unmanaged street parking with a capped, tiered residential
 
 To prevent densely occupied student houses from monopolizing neighborhood curbs, residential permits are strictly capped at two vehicles per household. The sharp price escalation from Tier 1 to Tier 2 creates a financial incentive for roommates to coordinate and reserve permits for those who genuinely rely on a vehicle for commuting to work or other far-away destinations on a regular basis. Rather than using coin-operated parking meters, signposts will be installed on blocks with a QR-code and zone-ID (as seen in Fig. 7) to allow guests to register their license plate and pay for parking on their phone. To prevent long-term vehicle storage on public streets, all parked vehicles will also be subject to a 72-hour maximum dwell limit.
 
-![Pay-by-phone curbside parking sign in Washington D.C.](/img/signpost.jpg)
-
-<p><strong>Fig. 7.</strong> Pay-by-phone curbside parking in Washington D.C. [13]. (Photo by Daquella Manera via Flickr, CC BY 2.0)</p>
+<figure>
+  <img src="/img/signpost.jpg" alt="Pay-by-phone curbside parking sign in Washington D.C." />
+  <figcaption><strong>Fig. 7.</strong> Pay-by-phone curbside parking in Washington D.C. [13]. (Photo by Daquella Manera via Flickr, CC BY 2.0)</figcaption>
+</figure>
 
 While some residents may initially resist restrictions on bringing cars to IV, our survey data indicates a solid baseline support for household permit limits. As shown in Fig. 8, the results are relatively even, but ultimately 47% of surveyed student-residents agreed to some extent with capping permits at one or two per household, compared to the 39% that disagreed.
 
-![Bar chart showing student agreement levels supporting household permit caps](/img/permitLimits.svg)
-
-<p><strong>Fig. 8.</strong> Student agreement levels regarding household residential permit caps.</p>
+<figure>
+  <img src="/img/permitLimits.svg" alt="Bar chart showing student agreement levels supporting household permit caps" className="chart" />
+  <figcaption><strong>Fig. 8.</strong> Student agreement levels regarding household residential permit caps.</figcaption>
+</figure>
 
 ### Scooter-Based LPR Enforcement {#lpr-enforcement}
 
@@ -200,9 +208,10 @@ These policies will be enforced by deploying electric scooters with License Plat
 - **Does Not Record:** Unlike fixed street surveillance, LPR cameras do not have to record or store continuous public footage, they merely perform brief, automated scans of license plates.
 - **Agile and Low Impact:** Lightweight electric scooters can navigate the streets of IV without contributing to the issue of vehicles cruising around and do not require expensive fuel or maintenance like a patrol car would.
 
-![Electric three-wheeled parking enforcement scan scooter equipped with optical LPR camera in Amsterdam](/img/scooter.jpg)
-
-<p><strong>Fig. 9.</strong> Electric three-wheeled parking enforcement "scan scooter" equipped with optical License Plate Recognition camera in Amsterdam [14]. (Photo by FaceMePLS via Wikimedia Commons, CC BY 2.0)</p>
+<figure>
+  <img src="/img/scooter.jpg" alt="Electric three-wheeled parking enforcement scan scooter equipped with optical LPR camera in Amsterdam" />
+  <figcaption><strong>Fig. 9.</strong> Electric three-wheeled parking enforcement "scan scooter" equipped with optical License Plate Recognition camera in Amsterdam [14]. (Photo by FaceMePLS via Wikimedia Commons, CC BY 2.0)</figcaption>
+</figure>
 
 Despite LPR cameras' efficiency, they have operational limits, including reduced accuracy when reading damaged or dirty license plates. Additionally, the Federal Highway Administration notes that Seattle's attempt to use LPR patrol data alone to calculate occupancy levels of streets was too imprecise [12]. To overcome this limitation, IV will pair scooter enforcement with the permit and virtual meter system to conduct occupancy tracking.
 
@@ -214,15 +223,17 @@ The parking reform model used in Aspen, Colorado, showcases the effectiveness of
 
 To assist drivers in locating available parking spaces, IVMD will deploy a software-driven mobile app to monitor parking. Conventional hardware tracking options are poorly suited for IV: installing pressure-plate sensors requires extensive labor and high ongoing maintenance costs, while fixed Artificial Intelligence (AI) camera surveillance sparks privacy concerns among approximately 75% of surveyed students (Fig. 10).
 
-![Bar chart showing student agreement that camera-based parking apps raise privacy concerns](/img/privacy.svg)
-
-<p><strong>Fig. 10.</strong> Student privacy concerns regarding camera-based parking surveillance apps.</p>
+<figure>
+  <img src="/img/privacy.svg" alt="Bar chart showing student agreement that camera-based parking apps raise privacy concerns" className="chart" />
+  <figcaption><strong>Fig. 10.</strong> Student privacy concerns regarding camera-based parking surveillance apps.</figcaption>
+</figure>
 
 Moving away from street sensors and cameras, the IVMD tracks block availability through a database that links resident permit registrations with real-time virtual parking meter timestamps. Aggregating active resident permits alongside timed visitor sessions allows the software to estimate block-by-block fullness without physical sensors. The mobile interface translates these real-time estimates into a color-coded heatmap (Fig. 11), guiding incoming drivers directly to open blocks and reducing the circling traffic that worsens congestion in IV.
 
-![Mockup of the proposed IV Live Parking Occupancy tracking-app interface heatmap](/img/appImage.jpg)
-
-<p><strong>Fig. 11.</strong> Mockup of our proposed tracking-app interface heatmap.</p>
+<figure>
+  <img src="/img/appImage.jpg" alt="Mockup of the proposed IV Live Parking Occupancy tracking-app interface heatmap" />
+  <figcaption><strong>Fig. 11.</strong> Mockup of our proposed tracking-app interface heatmap.</figcaption>
+</figure>
 
 ### Case Study: SFpark {#case-study-sfpark}
 
@@ -240,9 +251,10 @@ Many parking programs fail to build community trust because they lack resident p
 
 In addition to curbside management, using the existing, underutilized infrastructure that UCSB offers is crucial to reducing street congestion. Currently, many large parking lots are left empty overnight with a lot of open parking spaces, and according to Fig. 12, 84.6% of surveyed student car owners rarely or never use campus lots overnight. An overnight parking permit for IV student-residents exists, but it is too strict for many residents to use conveniently. According to UCSB Transportation and Parking Services, IV student-residents can only buy a night and weekend permit, valid from 5:00 PM–7:30 AM on the weekdays and all day on weekends [16]. This time restriction makes it inconvenient for students to use these parking lots, as they must move their cars early in the morning.
 
-![Bar chart showing how often students park in campus lots overnight](/img/overnight.svg)
-
-<p><strong>Fig. 12.</strong> Frequency of which student-drivers park in campus lots overnight.</p>
+<figure>
+  <img src="/img/overnight.svg" alt="Bar chart showing how often students park in campus lots overnight" className="chart" />
+  <figcaption><strong>Fig. 12.</strong> Frequency of which student-drivers park in campus lots overnight.</figcaption>
+</figure>
 
 To solve this issue without hurting commuters, the IVMD must introduce a modification to the IV student parking permit based around student schedules.
 
@@ -252,17 +264,19 @@ To solve this issue without hurting commuters, the IVMD must introduce a modific
 
 By simply restructuring the parking hours and limiting the lots the permit can be used at, UCSB can utilize its vastly unused parking spaces (Fig. 13) to free up curbside parking spaces in IV.
 
-{/* ![Empty UCSB parking lot during overnight hours](/img/fig-13-empty-ucsb-lot.jpg) */}
-
-<p><strong>Fig. 13.</strong> Empty UCSB parking lot during overnight hours.</p>
+<figure>
+  {/* <img src="/img/fig-13-empty-ucsb-lot.jpg" alt="Empty UCSB parking lot during overnight hours" /> */}
+  <figcaption><strong>Fig. 13.</strong> Empty UCSB parking lot during overnight hours.</figcaption>
+</figure>
 
 ## 5. Conclusion {#conclusion}
 
 Parking congestion and safety is a universal crisis, especially notable within Isla Vista's densely populated college town tightly compacted across 0.6 square miles. A population encompassing SBCC students, UCSB undergraduate students, graduate students, faculty, and families, the convenience and accessibility of vehicle usage is necessary to be compliant with work and personal needs. There is an imbalance of parking supply and demand due to limited land, ineffective land use, and high footprint per vehicle. These factors resulted in inevitable illegal and dangerous parking on red curbs, towing, and driveway, sidewalk, and alley blockage.
 
-![Isla Vista street parking congestion on Abrego Road](/img/carDP.jpg)
-
-<p><strong>Fig. 14.</strong> Isla Vista street parking congestion on Abrego Road.</p>
+<figure>
+  <img src="/img/carDP.jpg" alt="Isla Vista street parking congestion on Abrego Road" />
+  <figcaption><strong>Fig. 14.</strong> Isla Vista street parking congestion on Abrego Road.</figcaption>
+</figure>
 
 Although Isla Vista housing landlords provide parking permits per household, it does not counter the high vehicle traffic throughout IV. Despite IVCSD's Parking Compliance Program, regulations on illegal parking have been increasingly enforced, however this has seemingly resulted in a rise of citations and tickets, yet no consideration for assisting IV residents with parking alternatives. Additionally, UCSB's overnight parking permit is not easily accessible for IV student-residents and does not align with student schedules, therefore it does not provide an effective alternative to illegal parking.
 
@@ -270,9 +284,10 @@ To address this hazardous obstruction and critical safety concern, Santa Barbara
 
 Implementing these plans in a four-phase operation rather than springing it on residents all at once will allow time for residents to adjust and think about the possible benefits.
 
-![Flowchart depicting the four-phase Isla Vista Mobility District implementation roadmap](/img/implPLan.png)
-
-<p><strong>Fig. 15.</strong> A flow chart depicting the Isla Vista Mobility District implementation plan.</p>
+<figure>
+  <img src="/img/implPLan.png" alt="Flowchart depicting the four-phase Isla Vista Mobility District implementation roadmap" />
+  <figcaption><strong>Fig. 15.</strong> A flow chart depicting the Isla Vista Mobility District implementation plan.</figcaption>
+</figure>
 
 IVMD's development plan aligns with reducing greenhouse gas emissions from vehicles while respecting local Chumash tribes and communities by avoiding the construction of new parking structures that is harmful to both the land's history and its coastal environment.
 
