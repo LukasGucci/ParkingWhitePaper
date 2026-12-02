@@ -186,6 +186,15 @@
   border-bottom: 1px solid var(--paper-rule);
 }
 
+/* Image and chart styling */
+.markdown img {
+  display: block;
+  max-width: 80%;
+  height: auto;
+  margin: 1.5rem auto 0.5rem;
+  /* border: 1px solid var(--paper-rule); */
+}
+
 /* Print-friendly PDF layout */
 @media print {
   .navbar,
