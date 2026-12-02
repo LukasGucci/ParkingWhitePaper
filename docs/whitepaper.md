@@ -5,6 +5,8 @@ hide_title: true
 hide_table_of_contents: true
 description: "A white paper proposing the Isla Vista Mobility District (IVMD) to address parking congestion and safety in Isla Vista through residential permits, virtual meters, LPR enforcement, and UCSB overnight lot collaboration."
 ---
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 # The Isla Vista Mobility District: Parking Reimagined
 
@@ -117,7 +119,8 @@ Survey outreach was conducted through clubs, classes, and flyers with a QR code 
 
 ### Survey Analysis {#survey-analysis}
 
-#### Car Owners {#car-owners}
+<Tabs>
+  <TabItem value="car-owners" label="Car Owners" default>
 
 Surveyed student car owners reported consistent parking issues and showed preferences among proposed solutions.
 
@@ -131,7 +134,8 @@ Surveyed student car owners reported consistent parking issues and showed prefer
 
 <p><strong>Fig. 5.</strong> How long it takes students to find parking in IV.</p>
 
-#### Pedestrian Experience {#pedestrian-experience}
+  </TabItem>
+  <TabItem value="pedestrian-experience" label="Pedestrian Experience">
 
 Surveyed pedestrians reported that parking congestion is a hazard which affects them, and showed solution preferences:
 
@@ -143,7 +147,10 @@ Surveyed pedestrians reported that parking congestion is a hazard which affects 
 
 <p><strong>Fig. 6.</strong> Pedestrian perceived risk from illegally parked cars.</p>
 
-#### Key Takeaways {#key-takeaways}
+  </TabItem>
+</Tabs>
+
+### Key Takeaways {#key-takeaways}
 
 The survey shows a difference between what car owners and pedestrians experience and prioritize. Student drivers face difficulty and frustration finding parking spaces and agree with solutions that tend to expand parking access and not add restrictions. They like solutions such as new overnight campus permits (88.4% agree) rather than setting up time limits (76.9% disagree). Pedestrians feel the effects and the safety hazards (73.9%) that parking congestion has caused. They do not mind restrictive measures such as limiting parking permits to 1 to 2 per household (52.3%). Since enforcement and more restrictive measures would face pushback from car owners, Isla Vista needs a mixed approach that expands overnight campus parking and includes curbside management that funds transit alternatives.
 
