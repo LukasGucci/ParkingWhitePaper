@@ -198,6 +198,31 @@
   text-align: left;
 }
 
+.markdown figure#sign {
+  float: left;
+  width: 100%;
+  max-width: 300px;
+  margin: 0.35rem 1.5rem 1rem 0;
+}
+.markdown h2,
+.markdown h3 {
+  clear: both;
+}
+
+@media (max-width: 640px) {
+  .markdown figure#sign {
+    float: none;
+    max-width: 100%;
+    margin: 1.5rem auto 1.75rem;
+  }
+}
+
+.markdown figure#flowChart
+{
+  width: 90%;
+  max-width:100%;
+}
+
 /* Footnotes / References */
 .footnotes {
   margin-top: 3rem;
