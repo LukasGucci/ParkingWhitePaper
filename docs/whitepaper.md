@@ -68,7 +68,7 @@ Parking illegally can affect the quality of lives of residents. Due to limited p
 
 <figure>
 
-{![Car parked illegally in front of a fire hydrant in IV](/img/parkHydrant.jpg)}
+![Car parked illegally in front of a fire hydrant in IV](/img/parkHydrant.jpg)
 
 <figcaption><strong>Fig. 2.</strong> Car parked illegally in front of a fire hydrant in IV.</figcaption>
 </figure>
@@ -290,7 +290,7 @@ By simply restructuring the parking hours and limiting the lots the permit can b
 
 <figure>
 
-{![Empty UCSB parking lot during overnight hours](/img/empty.jpeg)}
+![Empty UCSB parking lot during overnight hours](/img/empty.jpeg)
 
 <figcaption><strong>Fig. 13.</strong> Empty UCSB parking lot during overnight hours.</figcaption>
 </figure>
