@@ -18,7 +18,7 @@ const sidebars = {
     {
       type: 'doc',
       id: 'iv-parking',
-      label: 'Defending our Home',
+      label: 'Parking Reimagined',
       className: 'sidebar-paper-title',
     },
     {
