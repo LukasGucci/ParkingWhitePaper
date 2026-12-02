@@ -195,6 +195,38 @@
   /* border: 1px solid var(--paper-rule); */
 }
 
+.markdown figure {
+  margin: 1.5rem 0 1.75rem;
+  break-inside: avoid;
+}
+
+.markdown figure img {
+  display: block;
+  margin: 0 auto;
+}
+
+.markdown img.chart {
+  width: 100%;
+  max-width: 720px;
+  padding: 0.75rem;
+  border: 1px solid var(--paper-rule);
+  border-radius: 6px;
+}
+
+.markdown figcaption,
+.markdown table + p {
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  color: var(--paper-muted);
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.markdown table + p {
+  margin-bottom: 1.75rem;
+  text-align: left;
+}
+
 /* Print-friendly PDF layout */
 @media print {
   .navbar,
