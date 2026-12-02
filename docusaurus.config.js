@@ -57,7 +57,7 @@ const config = {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
-            label: 'Table of Contents',
+            label: 'White Paper',
           },
           {
             href: 'https://github.com/facebook/docusaurus',
