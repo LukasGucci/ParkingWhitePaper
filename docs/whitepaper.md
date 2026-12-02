@@ -200,7 +200,7 @@ The IVMD will replace unmanaged street parking with a capped, tiered residential
 
 To prevent densely occupied student houses from monopolizing neighborhood curbs, residential permits are strictly capped at two vehicles per household. The sharp price escalation from Tier 1 to Tier 2 creates a financial incentive for roommates to coordinate and reserve permits for those who genuinely rely on a vehicle for commuting to work or other far-away destinations on a regular basis. Rather than using coin-operated parking meters, signposts will be installed on blocks with a QR-code and zone-ID (as seen in Fig. 7) to allow guests to register their license plate and pay for parking on their phone. To prevent long-term vehicle storage on public streets, all parked vehicles will also be subject to a 72-hour maximum dwell limit.
 
-<figure>
+<figure id = "sign">
 
 ![Pay-by-phone curbside parking sign in Washington D.C.](/img/signpost.jpg)
 
@@ -312,7 +312,7 @@ To address this hazardous obstruction and critical safety concern, Santa Barbara
 
 Implementing these plans in a four-phase operation rather than springing it on residents all at once will allow time for residents to adjust and think about the possible benefits.
 
-<figure>
+<figure id="flowChart">
 
 ![Flowchart depicting the four-phase Isla Vista Mobility District implementation roadmap](/img/implPLan.png)
 
