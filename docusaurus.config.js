@@ -1,7 +1,7 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Vonnegut Research Series.',
+  title: 'Isla Vista Mobility District',
   tagline: 'Papers on issues of interest to Isla Vista residents',
   favicon: 'img/logoInverse.svg',
 
