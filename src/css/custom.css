@@ -51,39 +51,44 @@
 }
 
 /* Dark mode overrides */
-html[data-theme='dark'] {
+:root[data-theme='dark'] {
   --paper-ink: #e3e6ea;
   --paper-muted: #a4abb3;
   --paper-rule: #343a40;
   --paper-inset: #23272b;
   --paper-accent: #4db6ac;
 
-  --ifm-color-primary: #4db6ac;
-  --ifm-color-primary-dark: #3da89e;
-  --ifm-color-primary-darker: #399f95;
-  --ifm-color-primary-darkest: #2f837b;
-  --ifm-color-primary-light: #62c0b7;
-  --ifm-color-primary-lighter: #6dc4bc;
-  --ifm-color-primary-lightest: #8fd3cd;
-  --ifm-link-color: #4db6ac;
-  --ifm-menu-color: #4db6ac;
-  --ifm-menu-color-active: #8fd3cd;
+  --ifm-color-primary: #4db6ac !important;
+  --ifm-color-primary-dark: #3da89e !important;
+  --ifm-color-primary-darker: #399f95 !important;
+  --ifm-color-primary-darkest: #2f837b !important;
+  --ifm-color-primary-light: #62c0b7 !important;
+  --ifm-color-primary-lighter: #6dc4bc !important;
+  --ifm-color-primary-lightest: #8fd3cd !important;
+  --ifm-link-color: #4db6ac !important;
+  --ifm-menu-color: #4db6ac !important;
+  --ifm-menu-color-active: #8fd3cd !important;
+  --ifm-navbar-link-color: #ffffff !important;
+  --ifm-navbar-link-hover-color: #8fd3cd !important;
 
-  --ifm-background-color: #181a1d;
-  --ifm-navbar-background-color: #1e354e;
-  --ifm-footer-background-color: #121417;
+  --ifm-background-color: #181a1d !important;
+  --ifm-navbar-background-color: #1e354e !important;
+  --ifm-footer-background-color: #121417 !important;
   --ifm-font-color-base: var(--paper-ink);
 }
 
-html[data-theme='dark'] .theme-doc-sidebar-menu .menu__link,
-html[data-theme='dark'] .theme-doc-sidebar-menu .menu__link:visited,
-html[data-theme='dark'] .markdown a {
-  color: #4db6ac;
+:root[data-theme='dark'] .theme-doc-sidebar-menu .menu__link,
+:root[data-theme='dark'] .theme-doc-sidebar-menu .menu__link:visited,
+:root[data-theme='dark'] .breadcrumbs__link,
+:root[data-theme='dark'] .markdown a {
+  color: #4db6ac !important;
 }
 
-html[data-theme='dark'] .theme-doc-sidebar-menu .menu__link:hover,
-html[data-theme='dark'] .theme-doc-sidebar-menu .menu__link--active {
-  color: #8fd3cd;
+:root[data-theme='dark'] .theme-doc-sidebar-menu .menu__link:hover,
+:root[data-theme='dark'] .theme-doc-sidebar-menu .menu__link--active,
+:root[data-theme='dark'] .breadcrumbs__link:hover,
+:root[data-theme='dark'] .markdown a:hover {
+  color: #8fd3cd !important;
 }
 
 /* Navbar text, links, and mobile/theme icons on the #2B4C6F header */
