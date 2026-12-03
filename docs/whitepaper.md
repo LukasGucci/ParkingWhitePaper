@@ -325,11 +325,15 @@ Prioritizing Isla Vista residents, IVMD will conduct usability tests throughout 
 
 ## 6. Call to Action {#call-to-action}
 
-Now that the research and proposal are conducted, it is time to call for an immediate action from within the institutions and community.
+Now that the research and proposal are completed, it is time to call for an immediate action from both the local institutions and the community who uses these streets every day.
 
-- **UCSB Administration:** Launch a pilot project addressing overnight campus permits for IV residents to open up empty campus parking.
-- **Santa Barbara County & IVCSD:** Collaborate to organize a poll for residents to gather information and fund smart meters, LPR scooter patrols, and enforcing 72-hour limits to reinvest all citation fees into mobility funds.
-- **IV Residents:** Attend IVCSD meetings to support these reforms and vote in participatory budgeting that allows for improvements into local transits.
+For the UCSB Administration, launch a pilot project that allows to extend overnight parking to 10:00 am in parking lots that are underused. This helps to take away cars from the IV streets to open up space without affecting commuters. 
+
+Santa Barbara County and IVCSD will form and sign a joint agreement to establish the Isla Vista Mobility District (IVMD). To start with, organize a community-wide survey for residents and have the county pool funds and resources to jumpstart IVCSD’s plans. From there, they introduce the tiered residential permits, guest meters, and LPR scooter patrols.  All proceeds from permit and citation fees will directly go into IV’s independent mobility funds. 
+
+IV Residents are the key to this reform. They need to attend IVCSD meetings and support the demand-side parking reform. They also need to participate in prototype testing of the parking app. Vote in participatory budgeting cycles every year to choose which improvements they want for Santa Barbara MTD such as expanding the bus routes, late-night shuttles, and safer bike and pedestrian infrastructure all around IV.
+
+If IVMD is implemented, the next decade or so will transform Isla Vista into a safer and more accessible town for both UCSB students, families, and others who live in the small town. It will create a place where emergency vehicles have clear access to fire hydrants and driveways, pedestrians and bikers can move without dodging illegally parked cars or worry about being at risk of oncoming cars. Also, the surrounding wetlands and Chumash lands remain protected from plans of new parking structures. By acting now, UCSB, Santa Barbara County, and IVCSD replaces ineffective ticketing and towing with a sustainable and self-funding transit model that develops alongside the community and can function as a blueprint for other dense college towns across California.
 
 ---
 
