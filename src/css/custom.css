@@ -109,6 +109,12 @@
 .navbar__link--active {
   color: #cbd5e1;
 }
+/* Sidebar Subheadings style */
+.sidebar-subitem > .menu__link {
+  padding-left: 1.75rem;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
 
 /* Byline styling below the main title */
 .byline {
@@ -148,7 +154,7 @@
   color: var(--paper-accent);
 }
 
-/* Clean academic table styling */
+/* Table styling */
 .markdown table {
   font-family: var(--paper-sans);
   font-size: 0.95rem;
