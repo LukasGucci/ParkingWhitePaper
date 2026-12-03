@@ -51,7 +51,7 @@
 }
 
 /* Dark mode overrides */
-[data-theme='dark'] {
+html[data-theme='dark'] {
   --paper-ink: #e3e6ea;
   --paper-muted: #a4abb3;
   --paper-rule: #343a40;
@@ -65,6 +65,8 @@
   --ifm-color-primary-light: #62c0b7;
   --ifm-color-primary-lighter: #6dc4bc;
   --ifm-color-primary-lightest: #8fd3cd;
+  --ifm-link-color: #4db6ac;
+  --ifm-menu-color-active: #4db6ac;
 
   --ifm-background-color: #181a1d;
   --ifm-navbar-background-color: #1e354e;
