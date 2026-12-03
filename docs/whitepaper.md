@@ -27,7 +27,7 @@ To tackle these concerns, we examine why this has been an ongoing issue and prop
 
 ## 2. Problem Analysis {#problem-analysis}
 
-### Universal Parking Issue {#universal-parking-issue}
+### 2.1 Universal Parking Issue {#universal-parking-issue}
 
 Parking congestion and safety are part of a larger-scale parking issue that is seen across the US. Cities have attempted to fix the parking shortage by supply-side mandates, where developers are required to build a minimum number of on-site parking. However, this strategy uses up all valuable real estate. According to the Parking Reform Network, in U.S. cities with over 1 million people, 22% of land in the city is occupied by parking [2]. This is often clustered around main streets and office districts, creating a dead zone around the city with valuable and walkable areas that limit residential and commercial growth. The journal argues that this space could be used to build more housing, businesses, and third spaces.
 
@@ -35,7 +35,7 @@ Besides taking up space, looking for parking wastes a significant amount of time
 
 Strict parking enforcement often exaggerates these financial burdens even more. To avoid steep citations, U.S. drivers overpay an average of 13 extra hours per year when they pay for parking [4]. When combined with INRIX Parking rate data, the cost of overpaying for parking amounts to more than $20 billion annually. Moreover, strict enforcement like towing disproportionately hurts low-income drivers by turning small violations into major financial burdens [5]. Taking back a car is expensive, costing around $250, and is increasing daily. These measures like ticketing and towing do not address the lack of systemic infrastructure. This prompts a shift in strategy where cities must adopt specific solutions that are tailored to their unique environments; for IV, this means a targeted, multi-layered approach to manage vehicle volume and space availability.
 
-### The Problem with Parking in IV {#problem-in-iv}
+### 2.2 The Problem with Parking in IV {#problem-in-iv}
 
 Parking congestion and overflow in the college town, IV, continues to grow immensely in conjunction with the University of California, Santa Barbara's admission rates. Alongside a 5.3% percentage increase between undergraduate admissions for Fall 2025 to Fall 2026, the UC is attempting to increase in-state enrollment via its UC 2030 capacity plan of adding over 17,000 undergraduate California residents by 2030 [6]. However, this plan exempts observance of the current 15,000 IV residents packed into approximately 0.6 square miles, more than half of whom are UCSB students and will continuously rise with the UC 2030 capacity plan. With a population density of 25,252 people per square mile, drivers struggle to find safe and convenient parking in such a limited space, even compared to other college towns [1].
 
@@ -51,7 +51,7 @@ Parking congestion and overflow in the college town, IV, continues to grow immen
 
 The imbalance of parking supply and demand spans IV. While car ownership and the town's population increases, there is limited land, ineffective land use, and high footprint per vehicle. This results in fragmented and shortage of parking space.
 
-### What Does This Lead To? {#what-does-this-lead-to}
+#### What Does This Lead To? {#what-does-this-lead-to}
 
 In response to the problem with parking in IV, many residents who cannot afford campus parking permits or housing parking permits due to their financial status or lack of accessibility are forced to park on the street. This results in many vehicles being forced to park illegally and risk being towed or accumulating violation tickets. According to our survey data, a prominent number of student-residents claim to see illegally parked cars frequently with 81.63% of the sample admitted to at least sometimes witnessing illegal parking.
 
@@ -62,7 +62,7 @@ In response to the problem with parking in IV, many residents who cannot afford 
 <figcaption><strong>Fig. 1.</strong> How often students see cars parked illegally.</figcaption>
 </figure>
 
-### Dangers of Parking Illegally {#dangers-of-parking-illegally}
+### 2.3 Dangers of Parking Illegally {#dangers-of-parking-illegally}
 
 Parking illegally can affect the quality of lives of residents. Due to limited parking space, many drivers resort to parking in front of driveways, blocking driveways, sidewalks, and roads. The public-right of way is not abided by in these areas due to inaccessibility for walking, biking, using a baby stroller, and other mobility devices which rely on these structures for convenient transportation and access. In order to move around these obstructions, residents are putting themselves at risk among oncoming traffic or being forced into blind spots of other vehicles. Additionally, congestion in these areas results in blockage of escape routes and safety items in emergencies, as shown in Fig. 2.
 
@@ -73,7 +73,7 @@ Parking illegally can affect the quality of lives of residents. Due to limited p
 <figcaption><strong>Fig. 2.</strong> Car parked illegally in front of a fire hydrant in IV.</figcaption>
 </figure>
 
-### IVCSD Parking Compliance Program {#ivcsd-compliance}
+#### IVCSD Parking Compliance Program {#ivcsd-compliance}
 
 With concern over parking safety and congestion growing, the IVCSD has employed a new parking compliance program in April 2026. According to Noozhawk, within a month of the program, 250 citations were issued—most red curb violations [7]. IVCSD enforces them with the Santa Barbara County Sheriff's Department, with staffing levels falling short on most days to keep pace with the rising daily offenses.
 
@@ -84,7 +84,7 @@ With concern over parking safety and congestion growing, the IVCSD has employed 
 <figcaption><strong>Fig. 3.</strong> Vehicle user experience as a result of parking scarcity in the last year.</figcaption>
 </figure>
 
-### Impact on Residents and Students {#impact-on-residents}
+### 2.4 Impact on Residents and Students {#impact-on-residents}
 
 While IVCSD is countering the influx of vehicles parking on red curbs and blocking driveways and sidewalks, there is a lack of resolution for IV drivers who must utilize vehicles to maintain an academic and work schedule. Noozhawk further reports on an IV resident who expresses that they do not want to bring a car to IV because they do not want to "worry about parking" and provided insight on her housemate who had to "park four blocks away and walk back 30 minutes [7]." For some, utilizing a vehicle is a practical necessity for reasons such as: household needs, off-site jobs, transportation during semester breaks, and off-site education such as Santa Barbara City College commonly partnered with UCSB. Our survey data in Fig. 4 demonstrates the overarching reasons why residents do not bring vehicles to IV, which coincides with the negative experience of residents who bring their vehicle.
 
@@ -96,12 +96,13 @@ While IVCSD is countering the influx of vehicles parking on red curbs and blocki
 </figure>
 
 This demonstrates the lack of consideration towards IV parking for residents who are primarily UCSB students, and introduces the perspective of monitoring the parking traffic and accessibility through budgeting techniques.
+### 2.5 Why More Parking Garages Aren't The Answer {#garages}
 
-### Land Ownership Concerns {#land-ownership}
+#### Land Ownership Concerns {#land-ownership}
 
 Historically and culturally, the Chumash, Native American people of the central and southern coastal regions of California, such as Santa Barbara, previously resided on IV's current landscape. In order to protect and manage the history, values, and concerns, amongst local Chumash tribes, the Chumash community, local government, and stakeholders collaborate within the development process involving land construction and excavation. In turn, under California Environmental laws such as the California Environmental Quality Act (CEQA) and Public Resources Code § 5097.9, deep grading or excavation to build underground parking and multi-level parking structures undergoes cultural review and can be harmful to the Chumash territory [8].
 
-### Environmental Laws {#environmental-laws}
+#### Environmental Laws {#environmental-laws}
 
 UCSB campus is also within the coastal zone, meaning the institution must comply with the 2010 Long Range Development Plan (LRDP), a plan for the campus expansion for UCSB 2025-2026, and must be compliant with the California Coastal Act and reviewed by California Environmental Quality Act (CEQA) [9].
 
@@ -111,25 +112,25 @@ Rather than creating and expanding parking infrastructures around the campus, UC
 
 ## 3. Survey Summary {#survey-summary}
 
-### Survey Objectives {#survey-objectives}
+### 3.1 Survey Objectives {#survey-objectives}
 
 We conducted a survey to better understand the experiences of IV residents, focusing on two main objectives:
 
 - **Measure parking issues:** Show how the parking congestion affects resident and commuter lives and understand what they have witnessed and dealt with.
 - **Gain feedback on proposed solutions:** Gather feedback from residents and commuters on certain proposed solutions to see whether they would support them.
 
-### Survey Design {#survey-design}
+### 3.2 Survey Design {#survey-design}
 
 The survey consists of 22 questions on Google Forms, with mainly multiple choice and Likert-scale questions. These questions help us understand the problems that students face and solutions that may work. The survey uses strategies to increase survey retention:
 
 - **Question branching:** The survey utilizes branching in the Google Form to split the 22 total questions between car owners and pedestrians. 13 car owner specific questions go in one branch and 6 go in the other branch. Both branches join together for the demographic questions.
 - **Question grouping and ordering:** Related Likert-scale questions are grouped together to make questions less confusing. The survey also uses a strategy to place the most important information at the top to increase survey retention and get the important data when respondents are most focused.
 
-### Survey Sample {#survey-sample}
+### 3.3 Survey Sample {#survey-sample}
 
 Survey outreach was conducted through clubs, classes, and flyers with a QR code posted around IV. In total the survey collected 49 responses from UCSB students, in which there were 48 IV residents and 1 commuter. 26 of the responses (~53%) were students who owned a car and the rest of the responses (~47%) did not own a car in IV. The sample does not have data for local families and SBCC students, but it reflects IV's core UCSB student population.
 
-### Survey Analysis {#survey-analysis}
+### 3.4 Survey Analysis {#survey-analysis}
 
 <Tabs>
   <TabItem value="car-owners" label="Car Owners" default>
@@ -168,13 +169,13 @@ Surveyed pedestrians reported that parking congestion is a hazard which affects 
   </TabItem>
 </Tabs>
 
-### Key Takeaways {#key-takeaways}
+### 3.5 Key Takeaways {#key-takeaways}
 
 The survey shows a difference between what car owners and pedestrians experience and prioritize. Student drivers face difficulty and frustration finding parking spaces and agree with solutions that tend to expand parking access and not add restrictions. They like solutions such as new overnight campus permits (88.4% agree) rather than setting up time limits (76.9% disagree). Pedestrians feel the effects and the safety hazards (73.9%) that parking congestion has caused. They do not mind restrictive measures such as limiting parking permits to 1 to 2 per household (52.3%). Since enforcement and more restrictive measures would face pushback from car owners, Isla Vista needs a mixed approach that expands overnight campus parking and includes curbside management that funds transit alternatives.
 
 ## 4. Solution: The Isla Vista Mobility District {#solution-ivmd}
 
-### Santa Barbara County and IVCSD Collaboration {#county-ivcsd-collaboration}
+### 4.1 Santa Barbara County and IVCSD Collaboration {#county-ivcsd-collaboration}
 
 To address IV's chronic parking problem, this project proposes a multi-layered policy and infrastructure solution executed through a formal collaboration between Santa Barbara County and IVCSD to form the Isla Vista Mobility District (IVMD). Modeled on Mobility Benefit District principles [11], the IVMD will function as a unified transportation governance framework, replacing IV's fragmented and unmanaged street parking with a unified demand-side system. Rather than attempting to physically build a solution to the parking deficit, the IVMD proposes three key pillars to optimize spatial capacity in IV:
 
@@ -184,7 +185,7 @@ To address IV's chronic parking problem, this project proposes a multi-layered p
 
 To overcome public resistance to paid parking, permit, fees, and citation revenues will be earmarked for an independent public mobility fund governed by participatory governance [11]. This framework succeeds at addressing both the economic and political drivers of IV's parking gridlock. Aligning vehicle volume with curb capacity is key to reducing the incessant circling around the block in search of a parking spot. Although residents may not like the idea, it is simply not feasible for every individual to have a vehicle.
 
-### Curb Management: Residential Permits & Virtual Parking Meters {#curb-management}
+### 4.2 Curb Management: Residential Permits & Virtual Parking Meters {#curb-management}
 
 The IVMD will replace unmanaged street parking with a capped, tiered residential parking permit system, paired with virtual parking meters for curbside parking for unpermitted vehicles. Residential streets will be designated as paid parking zones where vehicles with an active residential permit are exempt from hourly meter rates. Eliminating free curb-side parking will reduce the amount of non-resident vehicles in IV that are brought in for parties and other special events. This allows IVMD to protect street access to residents while monetizing and leaving room for visitors.
 
@@ -216,7 +217,7 @@ While some residents may initially resist restrictions on bringing cars to IV, o
 <figcaption><strong>Fig. 8.</strong> Student agreement levels regarding household residential permit caps.</figcaption>
 </figure>
 
-### Scooter-Based LPR Enforcement {#lpr-enforcement}
+### 4.3 Scooter-Based LPR Enforcement {#lpr-enforcement}
 
 These policies will be enforced by deploying electric scooters with License Plate Recognition (LPR) cameras into residential areas to check the license plates of parked vehicles. LPR cameras are capable of determining the duration a vehicle has spent in a parking spot, allowing easy enforcement of our proposed 72 hour limit. There are numerous benefits to this method of enforcement:
 
@@ -233,11 +234,11 @@ These policies will be enforced by deploying electric scooters with License Plat
 
 Despite LPR cameras' efficiency, they have operational limits, including reduced accuracy when reading damaged or dirty license plates. Additionally, the Federal Highway Administration notes that Seattle's attempt to use LPR patrol data alone to calculate occupancy levels of streets was too imprecise [12]. To overcome this limitation, IV will pair scooter enforcement with the permit and virtual meter system to conduct occupancy tracking.
 
-### Case Study: Aspen, Colorado {#case-study-aspen}
+#### Case Study: Aspen, Colorado {#case-study-aspen}
 
 The parking reform model used in Aspen, Colorado, showcases the effectiveness of residential permits with digital guest meters and automated enforcement. Facing heavy curbside spillover from seasonal visitors and commuters into residential areas, Aspen adopted a digital permit system while additionally implementing paid curb zones and LPR cameras mounted on cars. This transition allowed Aspen to verify curbside cars two to three times per day compared to twice per week beforehand [12]. Applying this model to the compact IV streets with electric scooters instead of patrol cars allows the same efficiency without adding more congestion.
 
-### Digital Infrastructure: Software-Driven Tracking {#digital-infrastructure}
+### 4.4 Digital Infrastructure: Software-Driven Tracking {#digital-infrastructure}
 
 To assist drivers in locating available parking spaces, IVMD will deploy a software-driven mobile app to monitor parking. Conventional hardware tracking options are poorly suited for IV: installing pressure-plate sensors requires extensive labor and high ongoing maintenance costs, while fixed Artificial Intelligence (AI) camera surveillance sparks privacy concerns among approximately 75% of surveyed students (Fig. 10).
 
@@ -257,19 +258,19 @@ Moving away from street sensors and cameras, the IVMD tracks block availability 
 <figcaption><strong>Fig. 11.</strong> Mockup of our proposed tracking-app interface heatmap.</figcaption>
 </figure>
 
-### Case Study: SFpark {#case-study-sfpark}
+#### Case Study: SFpark {#case-study-sfpark}
 
 A proven precedent to reduce parking congestion through block-occupancy tracking software is the SFpark program implemented by the city of San Francisco from 2011 to 2013, which later expanded into a permanent system [15]. It began as a federally funded traffic management system that used wireless sensors to track real time data and adjust parking prices to match demand. During the pilot evaluation, SFpark demonstrated that dynamically adjusting hourly prices stabilizes parking availability without uniformly raising costs for drivers, reducing peak fullness by 45% in high demand areas [15].
 
 While SFpark's pilot relied on wireless sensors installed in its 6000 parking spaces, the succeeding model estimated block fullness directly from parking meter data, avoiding the high maintenance costs of sensors [15]. The IVMD adapts this methodology by aggregating residential permits and virtual meter timestamps. However, omitting SFpark's dynamic hourly rates suits the community better; predictable flat pricing prevents the confusion and public backlash triggered by Ventura, California's 2011 two-tiered hourly meter rollout ($1/hour for the first two hours, $1.50/hour after) [12].
 
-### Reinvestment and Participatory Governance {#reinvestment-governance}
+### 4.5 Reinvestment and Participatory Governance {#reinvestment-governance}
 
 To prevent paid parking from being viewed as restrictive while creating lasting community support, 100% of revenue from permits, virtual parking meters, and citations will go into an independent public mobility fund. Adapted from the urban planning frameworks of Donald Shoup, the IVCSD will govern the fund through annual participatory budgeting to ensure revenues directly serve the residents who pay into the system [11]. Administering the fund at a neighborhood level ensures financial transparency and guarantees every dollar collected remains within the IV community, rather than going toward the Santa Barbara County general treasury.
 
 Many parking programs fail to build community trust because they lack resident participation, at most informing residents of their plans without granting them a say. Allowing people to propose ideas and vote on decisions transforms paid parking into a visible benefit to the community. The real-time fund balance and voter-selected projects will be made accessible to residents on the IVCSD website. This model builds trust in the paid parking system and helps fund alternatives that reduce car dependency, with possibilities such as more Santa Barbara MTD bus routes, late-night shuttles, neighborhood car sharing, and better walking and biking infrastructure.
 
-### UCSB Collaboration: IV Resident Parking Lot Permits {#ucsb-collaboration}
+### 4.6 UCSB Collaboration: IV Resident Parking Lot Permits {#ucsb-collaboration}
 
 In addition to curbside management, using the existing, underutilized infrastructure that UCSB offers is crucial to reducing street congestion. Currently, many large parking lots are left empty overnight with a lot of open parking spaces, and according to Fig. 12, 84.6% of surveyed student car owners rarely or never use campus lots overnight. An overnight parking permit for IV student-residents exists, but it is too strict for many residents to use conveniently. According to UCSB Transportation and Parking Services, IV student-residents can only buy a night and weekend permit, valid from 5:00 PM–7:30 AM on the weekdays and all day on weekends [16]. This time restriction makes it inconvenient for students to use these parking lots, as they must move their cars early in the morning.
 
