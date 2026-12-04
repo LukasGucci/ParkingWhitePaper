@@ -111,7 +111,7 @@ Also, most of the open wetland surrounding the campus is called the North Campus
 
 <figure>
 
-![Restored native grassland and coastal wetlands off the Mesa Trail at UCSB North Campus Open Space](/img/ncosWetlands.jpg)
+![Restored native grassland and coastal wetlands off the Mesa Trail at UCSB North Campus Open Space](/img/grassland.png)
 
 <figcaption><strong>Fig. 5.</strong> Restored native grassland and coastal wetlands off the Mesa Trail at UCSB's North Campus Open Space [12]. (Photo credit: UC Santa Barbara)</figcaption>
 </figure>
