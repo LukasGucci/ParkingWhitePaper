@@ -251,7 +251,7 @@ The parking reform model used in Aspen, Colorado, showcases the effectiveness of
 
 ### 4.4 UCSB Supply Relief: Overnight Permit Expansion {#ucsb-collaboration}
 
-In addition to curbside management, using the existing, underutilized infrastructure that UCSB offers is crucial to reducing street congestion. Currently, many large parking lots are left empty overnight with a lot of open parking spaces, and according to Fig. 11, 84.6% of surveyed student car owners rarely or never use campus lots overnight. An overnight parking permit for IV student-residents exists, but it is too strict for many residents to use conveniently. According to UCSB Transportation and Parking Services, IV student-residents can only buy a night and weekend permit, valid from 5:00 PM–7:30 AM on the weekdays and all day on weekends [16]. This time restriction makes it inconvenient for students to use these parking lots, as they must move their cars early in the morning.
+Alongside curbside management, utilizing UCSB's existing off-street parking capacity is essential to relieving residential street congestion. While 88.4% of surveyed student car owners support expanding overnight campus permits, 84.6% rarely or never use campus lots overnight (Fig. 11). Currently, UCSB Transportation and Parking Services (TPS) restricts Isla Vista student-residents to a Night and Weekend permit valid only from 5:00 PM to 7:30 AM on weekdays and all day on weekends [16]. Requiring students to relocate their vehicles before 7:30 AM makes the permit impractical for typical academic schedules, leaving vast sections of campus parking structures empty overnight (Fig. 12) while IV streets overflow.
 
 <figure className="chart">
 
@@ -260,13 +260,13 @@ In addition to curbside management, using the existing, underutilized infrastruc
 <figcaption><strong>Fig. 11.</strong> Frequency of which student-drivers park in campus lots overnight.</figcaption>
 </figure>
 
-To solve this issue without hurting commuters, the IVMD must introduce a modification to the IV student parking permit based around student schedules.
+To provide a practical off-street alternative—particularly for student households capped out of Tier 1 and Tier 2 street permits (learn more in 4.2)—the IVMD will partner with UCSB TPS to restructure the IV overnight permit around three adjustments:
 
-- **Adjusted Hours:** Allows use of lots until 10:00 AM to give students a more realistic schedule to move their cars without affecting commuters.
-- **Specific Parking Lots:** Only includes underutilized parking lots that are not constantly overcrowded, leaving commuters unharmed.
-- **IVMD App Integration:** Links the permit to the proposed IVMD app to display real-time lot availability and restrictions, providing updates to move cars and seamless transitions between IV and campus parking.
+- **Extended Morning Hours:** Push the weekday move-out deadline from 7:30 AM to 10:00 AM, giving students a realistic morning window to relocate vehicles before peak daytime commuter demand arrives.
+- **Targeted Lot Designation:** Restrict permit eligibility to underutilized peripheral and structure lots rather than high-demand central lots, preserving daytime capacity for faculty, staff, and commuters.
+- **IVMD App Integration:** Link campus permits directly to the IVMD mobile app (Section 4.5) to display real-time lot availability, clarify lot-specific rules, and send automated reminders ahead of the 10:00 AM cutoff.
 
-By simply restructuring the parking hours and limiting the lots the permit can be used at, UCSB can utilize its vastly unused parking spaces (Fig. 12) to free up curbside parking spaces in IV.
+By pairing extended morning hours with targeted lot allocations, UCSB can absorb residential vehicle overflow using existing infrastructure—freeing up IV curbs without building new garages or displacing daytime campus commuters.
 
 <figure>
 
@@ -286,7 +286,9 @@ To assist drivers in locating available parking spaces, IVMD will deploy a softw
 <figcaption><strong>Fig. 13.</strong> Student privacy concerns regarding camera-based parking surveillance apps.</figcaption>
 </figure>
 
-Moving away from street sensors and cameras, the IVMD tracks block availability through a database that links resident permit registrations with real-time virtual parking meter timestamps. Aggregating active resident permits alongside timed visitor sessions allows the software to estimate block-by-block fullness without physical sensors. The mobile interface translates these real-time estimates into a color-coded heatmap (Fig. 14), guiding incoming drivers directly to open blocks and reducing the circling traffic that worsens congestion in IV.
+Moving away from street sensors and fixed cameras, the IVMD estimates block-by-block availability through a centralized database that combines real-time virtual meter check-ins, active residential permit counts, and periodic block snapshots from LPR scooter patrols. While timed guest meter sessions provide exact live counts by block zone, periodic LPR scans calibrate where permitted resident vehicles are distributed across neighborhood streets without requiring in-ground hardware. To protect student privacy, the platform processes plate scans strictly for aggregate block-level occupancy percentages and never exposes individual vehicle locations. 
+
+The mobile interface translates these real-time estimates into a color-coded heatmap (Fig. 14), guiding incoming drivers directly to open residential blocks and reducing the circling traffic that worsens congestion in IV. Beyond street parking, the app integrates directly with the UCSB overnight lot program (Section 4.4) to display live space availability in participating campus lots and send automated push notifications ahead of the 10:00 AM weekday move-out deadline. Residents and visitors can also pay virtual meter sessions, manage household permits, and view live mobility fund balances within the same interface, creating a single digital hub for the district.
 
 <figure>
 
@@ -320,7 +322,7 @@ Parking congestion and safety is a universal crisis, especially notable within I
 
 Although Isla Vista housing landlords provide parking permits per household, it does not counter the high vehicle traffic throughout IV. Despite IVCSD's Parking Compliance Program, regulations on illegal parking have been increasingly enforced, however this has seemingly resulted in a rise of citations and tickets, yet no consideration for assisting IV residents with parking alternatives. Additionally, UCSB's overnight parking permit is not easily accessible for IV student-residents and does not align with student schedules, therefore it does not provide an effective alternative to illegal parking.
 
-To address this hazardous obstruction and critical safety concern, Santa Barbara County and IVCSD can collaborate and form the Isla Vista Mobility District (IVMD), our proposed unified transportation governance framework to combat parking congestion and dangers. 
+To address this hazardous obstruction and critical safety concern, Santa Barbara County IVCSD, and UCSB can collaborate and form the Isla Vista Mobility District (IVMD), our proposed unified transportation governance framework to combat parking congestion and dangers. 
 
 <figure id="flowChart">
 
@@ -331,19 +333,19 @@ To address this hazardous obstruction and critical safety concern, Santa Barbara
 
 IVMD aligns with reducing greenhouse gas emissions from vehicles while respecting local Chumash tribes and communities by avoiding the construction of new parking structures that is harmful to both the land's history and its coastal environment.
 
-Prioritizing Isla Vista residents, IVMD will conduct usability tests throughout implementation and utilize earmarking. All permit and citation proceeds will be given back to the community by allocating towards an independent public mobility fund so residents can decide which local transportation alternatives will be funded. IVMD provides a system that will combat environmental and cultural concerns while benefiting the lives of Isla Vista residents through parking accessibility and convenience in their day-to-day lives.
+Prioritizing Isla Vista residents, IVMD will conduct usability tests throughout implementation and utilize earmarking. All net proceeds will be given back to the community by allocating towards an independent public mobility fund so residents can decide which local transportation alternatives will be funded. IVMD provides a system that will combat environmental and cultural concerns while benefiting the lives of Isla Vista residents through parking accessibility and convenience in their day-to-day lives.
 
 ## 6. Call to Action {#call-to-action}
 
-Now that the research and proposal are completed, it is time to call for an immediate action from both the local institutions and the community who uses these streets every day.
+Resolving Isla Vista's parking and safety crisis requires coordinated action from the local institutions that govern the area and the residents who rely on its streets every day. Rather than continuing reactive ticketing and towing policies that penalize drivers without creating viable alternatives, Santa Barbara County, IVCSD, UCSB, and the IV community must work together to launch the Isla Vista Mobility District (IVMD).
 
-For the UCSB Administration, launch a pilot project that allows to extend overnight parking to 10:00 am in parking lots that are underused. This helps to take away cars from the IV streets to open up space without affecting commuters.
+Santa Barbara County and IVCSD should begin by executing a formal joint agreement to establish the IVMD and pooling initial startup resources to build the digital permit registry and live occupancy app. Following community outreach and beta testing, both agencies can phase in the $100 and $250 tiered residential permits, QR-code virtual visitor meters, and electric License Plate Recognition (LPR) scooter patrols, ensuring that 100% of net proceeds from permits, meters, and citations are legally earmarked for IV's independent public mobility fund.
 
-Santa Barbara County and IVCSD will form and sign a joint agreement to establish the Isla Vista Mobility District (IVMD). To start with, organize a community-wide survey for residents and have the county pool funds and resources to jumpstart IVCSD's plans. From there, they introduce the tiered residential permits, guest meters, and LPR scooter patrols. All proceeds from permit and citation fees will directly go into IV's independent mobility funds.
+Simultaneously, the UCSB Administration should join the IVMD framework by launching a Phase 2 pilot program that extends student overnight parking permits until 10:00 AM in underutilized campus lots. Restructuring permit hours in low-demand lots immediately relieves overnight street overcrowding in Isla Vista without encroaching on daytime commuter capacity or disturbing protected coastal wetlands and Chumash cultural sites.
 
-IV Residents are the key to this reform. They need to attend IVCSD meetings and support the demand-side parking reform. They also need to participate in prototype testing of the parking app. Vote in participatory budgeting cycles every year to choose which improvements they want for Santa Barbara MTD such as expanding the bus routes, late-night shuttles, and safer bike and pedestrian infrastructure all around IV.
+Finally, Isla Vista residents are essential to turning this policy framework into a lasting community asset. Students and local families should attend IVCSD board meetings to support demand-side reform, participate in prototype usability testing for the live parking occupancy app, and vote in annual participatory budgeting cycles to direct net mobility funds toward expanded Santa Barbara MTD bus routes, late-night shuttles, neighborhood car-sharing, and safer bike and pedestrian infrastructure.
 
-If IVMD is implemented, the next decade or so will transform Isla Vista into a safer and more accessible town for both UCSB students, families, and others who live in the small town. It will create a place where emergency vehicles have clear access to fire hydrants and driveways, pedestrians and bikers can move without dodging illegally parked cars or worry about being at risk of oncoming cars. Also, the surrounding wetlands and Chumash lands remain protected from plans of new parking structures. By acting now, UCSB, Santa Barbara County, and IVCSD replaces ineffective ticketing and towing with a sustainable and self-funding transit model that develops alongside the community and can function as a blueprint for other dense college towns across California.
+Implemented together, these steps will transform Isla Vista into a safer, more accessible neighborhood where emergency vehicles have unobstructed access to fire hydrants and driveways, pedestrians and cyclists no longer dodge illegally parked cars, and surrounding coastal ecosystems remain protected from garage construction. By acting now, Santa Barbara County, IVCSD, and UCSB can replace punitive enforcement with a sustainable, self-funding mobility model that serves as a blueprint for dense college towns across California.
 
 ---
 
