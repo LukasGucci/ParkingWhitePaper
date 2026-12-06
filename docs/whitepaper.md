@@ -320,9 +320,7 @@ Parking congestion and safety is a universal crisis, especially notable within I
 
 Although Isla Vista housing landlords provide parking permits per household, it does not counter the high vehicle traffic throughout IV. Despite IVCSD's Parking Compliance Program, regulations on illegal parking have been increasingly enforced, however this has seemingly resulted in a rise of citations and tickets, yet no consideration for assisting IV residents with parking alternatives. Additionally, UCSB's overnight parking permit is not easily accessible for IV student-residents and does not align with student schedules, therefore it does not provide an effective alternative to illegal parking.
 
-To address this hazardous obstruction and critical safety concern, Santa Barbara County and IVCSD can collaborate and form the Isla Vista Mobility District (IVMD), our proposed unified transportation governance framework to combat parking congestion and dangers through implementation of optimizing spatial capacity by limiting vehicle volume, reducing free curb parking, and developing a software-driven tracking system.
-
-Implementing these plans in a four-phase operation rather than springing it on residents all at once will allow time for residents to adjust and think about the possible benefits.
+To address this hazardous obstruction and critical safety concern, Santa Barbara County and IVCSD can collaborate and form the Isla Vista Mobility District (IVMD), our proposed unified transportation governance framework to combat parking congestion and dangers. 
 
 <figure id="flowChart">
 
@@ -331,7 +329,7 @@ Implementing these plans in a four-phase operation rather than springing it on r
 <figcaption><strong>Fig. 16.</strong> A flow chart depicting the Isla Vista Mobility District implementation plan.</figcaption>
 </figure>
 
-IVMD's development plan aligns with reducing greenhouse gas emissions from vehicles while respecting local Chumash tribes and communities by avoiding the construction of new parking structures that is harmful to both the land's history and its coastal environment.
+IVMD aligns with reducing greenhouse gas emissions from vehicles while respecting local Chumash tribes and communities by avoiding the construction of new parking structures that is harmful to both the land's history and its coastal environment.
 
 Prioritizing Isla Vista residents, IVMD will conduct usability tests throughout implementation and utilize earmarking. All permit and citation proceeds will be given back to the community by allocating towards an independent public mobility fund so residents can decide which local transportation alternatives will be funded. IVMD provides a system that will combat environmental and cultural concerns while benefiting the lives of Isla Vista residents through parking accessibility and convenience in their day-to-day lives.
 
