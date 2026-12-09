@@ -49,7 +49,7 @@ const sidebars = {
         {type: 'link', label: '3.1 - Survey Objectives', href: `${PAPER}#survey-objectives`, className: 'sidebar-subitem'},
         {type: 'link', label: '3.2 - Survey Design', href: `${PAPER}#survey-design`, className: 'sidebar-subitem'},
         {type: 'link', label: '3.3 - Survey Sample', href: `${PAPER}#survey-sample`, className: 'sidebar-subitem'},
-        {type: 'link', label: '3.4 - Survey Analysis', href: `${PAPER}#survey-analysis`, className: 'sidebar-subitem'},
+        {type: 'link', label: '3.4 - Survey Analysis', href: `${PAPER}#Car Owner vs. Pedestrian Survey Findings`, className: 'sidebar-subitem'},
         {type: 'link', label: '3.5 - Key Takeaways', href: `${PAPER}#key-takeaways`, className: 'sidebar-subitem'},
       ],
     },
