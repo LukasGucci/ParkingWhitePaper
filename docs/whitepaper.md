@@ -68,7 +68,7 @@ Parking illegally can affect the quality of lives of residents. Due to limited p
 
 <figure>
 
-![Car parked illegally in front of a fire hydrant in IV](/img/parkHydrant.jpg)
+![Car parked illegally in front of a fire hydrant in IV](/img/hydrantparker.svg)
 
 <figcaption><strong>Fig. 2.</strong> Car parked illegally in front of a fire hydrant in IV.</figcaption>
 </figure>
