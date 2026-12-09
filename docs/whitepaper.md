@@ -138,7 +138,7 @@ The survey consists of 22 questions on Google Forms, with mainly multiple choice
 
 Survey outreach was conducted through clubs, classes, and flyers with a QR code posted around IV. In total the survey collected 49 responses from UCSB students, in which there were 48 IV residents and 1 commuter. 26 of the responses (~53%) were students who owned a car and the rest of the responses (~47%) did not own a car in IV. The sample does not have data for local families and SBCC students, but it reflects IV's core UCSB student population.
 
-### 3.4 Survey Analysis {#survey-analysis}
+### 3.4 Car Owner vs. Pedestrian Survey Findings {#survey-analysis}
 
 <Tabs>
   <TabItem value="car-owners" label="Car Owners" default>
