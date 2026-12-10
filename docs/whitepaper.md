@@ -305,9 +305,9 @@ Parking congestion and safety is a universal crisis, especially notable within I
 
 <figure>
 
-![Isla Vista street parking congestion on Abrego Road](/img/carDP.jpg)
+![Isla Vista street parking congestion on Abrego Road](/img/congestion.jpg)
 
-<figcaption><strong>Fig. 15.</strong> Isla Vista street parking congestion on Abrego Road.</figcaption>
+<figcaption><strong>Fig. 15.</strong> Isla Vista street parking congestion on Del Playa.</figcaption>
 </figure>
 
 Although Isla Vista housing landlords provide parking permits per household, it does not counter the high vehicle traffic throughout IV. Despite IVCSD's Parking Compliance Program, regulations on illegal parking have been increasingly enforced, however this has seemingly resulted in a rise of citations and tickets, yet no consideration for assisting IV residents with parking alternatives. Additionally, UCSB's overnight parking permit is not easily accessible for IV student-residents and does not align with student schedules, therefore it does not provide an effective alternative to illegal parking.
