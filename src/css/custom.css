@@ -311,6 +311,18 @@
   font-weight: 600;
 }
 
+/* Shaded callout box for survey findings bullets */
+.survey-callout {
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 12%, transparent);
+  padding: 1rem 1.25rem;
+  margin: 0.75rem 0 1.5rem;
+  border-radius: 6px;
+}
+
+.survey-callout ul {
+  margin-bottom: 0;
+}
+
 /* Print-friendly PDF layout */
 @media print {
   .navbar,
