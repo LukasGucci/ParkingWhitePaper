@@ -136,13 +136,13 @@ The survey consists of 22 questions on Google Forms, with mainly multiple choice
   <TabItem value="car-owners" label="Car Owners" default>
 
 Surveyed student car owners reported consistent parking issues and showed preferences among proposed solutions:
-
+<div className="survey-callout">
 - 48% of the student car owners rely on street parking, and 69.2% of the respondents spend more than 10 minutes searching for a spot, including 11.5% of all car owners who spend 30+ minutes (Fig. 6).
 - 65.4% always or often avoid driving because they are concerned about losing their spot.
 - In this past year 38.5% of respondents received a parking ticket and 34.6% parked illegally.
 - 88.4% of car owners would support the creation of a new overnight parking permit, while car owners are split in the middle about limiting parking permits to 1 or 2 people per household.
 - 76.9% disagree with setting up stricter time limits on street parking.
-
+</div>
 <figure className="chart">
 
 ![Bar chart showing average time it takes students to find parking in IV](/img/averageTimePark.svg)
@@ -154,11 +154,11 @@ Surveyed student car owners reported consistent parking issues and showed prefer
   <TabItem value="pedestrian-experience" label="Pedestrian Experience">
 
 Surveyed pedestrians reported that parking congestion is a hazard which affects them, and showed solution preferences:
-
+<div className="survey-callout">
 - Alongside 43.5% of the surveyed pedestrians not owning a car and 39.1% preferring walking, biking, or public transport, 30.4% of them report that parking is too difficult and parking permits are too expensive as reasons for not bringing a car to IV.
 - 73.9% have seen cars parked illegally in IV, and 73.9% also believe that illegally parked cars are at least a moderate safety hazard (Fig. 7).
 - 52.3% of pedestrians agree about limiting parking permits to 1 or 2 people per household.
-
+</div>
 <figure className="chart">
 
 ![Bar chart showing how much of a hazard pedestrians consider illegally parked cars](/img/hazard.svg)
