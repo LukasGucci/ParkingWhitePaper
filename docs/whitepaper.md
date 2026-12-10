@@ -130,7 +130,7 @@ Survey outreach was conducted through clubs, classes, and flyers with a QR code 
 
 The survey consists of 22 questions on Google Forms, with mainly multiple choice and Likert-scale questions. These questions help us understand the problems that students face and solutions that may work. The survey uses strategies to increase survey retention. First, it utilizes branching in the Google Form to split the 22 total questions between car owners and pedestrians. 13 car owner specific questions go in one branch and 6 go in the other branch. Both branches join together for the demographic questions. Related Likert-scale questions are grouped together to make questions less confusing. The survey also uses a strategy to place the most important information at the top to increase survey retention and get the important data when respondents are most focused.
 
-### 3.4 Car Owner vs. Pedestrian Survey Findings {#survey-analysis}
+### 3.3 Car Owner vs. Pedestrian Survey Findings {#survey-analysis}
 
 <Tabs>
   <TabItem value="car-owners" label="Car Owners" default>
