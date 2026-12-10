@@ -305,7 +305,7 @@ Parking congestion and safety is a universal crisis, especially notable within I
 
 <figure>
 
-![Isla Vista street parking congestion on Abrego Road](/img/congestion.jpg)
+![Isla Vista street parking congestion on Del Playa](/img/congestion.jpg)
 
 <figcaption><strong>Fig. 15.</strong> Isla Vista street parking congestion on Del Playa.</figcaption>
 </figure>
