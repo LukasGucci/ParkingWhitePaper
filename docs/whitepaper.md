@@ -120,23 +120,15 @@ Rather than creating and expanding parking infrastructures around the campus, UC
 
 ## 3. Survey Summary {#survey-summary}
 
-### 3.1 Survey Objectives {#survey-objectives}
+### 3.1 Survey Objectives and Sample {#survey-objectives}
 
-We conducted a survey to better understand the experiences of IV residents, focusing on two main objectives:
+We conducted a survey to better understand the experiences of IV residents, focusing on two main objectives. First, we aimed to measure parking issues by showing how parking congestion affects resident and commuter lives and understanding what they have witnessed and dealt with. Second, we sought to gather feedback from residents and commuters on certain proposed solutions to see whether they would support them.
 
-- **Measure parking issues:** Show how the parking congestion affects resident and commuter lives and understand what they have witnessed and dealt with.
-- **Gain feedback on proposed solutions:** Gather feedback from residents and commuters on certain proposed solutions to see whether they would support them.
+Survey outreach was conducted through clubs, classes, and flyers with a QR code posted around IV. In total, the survey collected 49 responses from UCSB students, in which there were 48 IV residents and 1 commuter. 26 of the responses (~53%) were students who owned a car and the rest of the responses (~47%) did not own a car in IV. The sample does not have data for local families and SBCC students, but it reflects IV's core UCSB student population.
 
 ### 3.2 Survey Design {#survey-design}
 
-The survey consists of 22 questions on Google Forms, with mainly multiple choice and Likert-scale questions. These questions help us understand the problems that students face and solutions that may work. The survey uses strategies to increase survey retention:
-
-- **Question branching:** The survey utilizes branching in the Google Form to split the 22 total questions between car owners and pedestrians. 13 car owner specific questions go in one branch and 6 go in the other branch. Both branches join together for the demographic questions.
-- **Question grouping and ordering:** Related Likert-scale questions are grouped together to make questions less confusing. The survey also uses a strategy to place the most important information at the top to increase survey retention and get the important data when respondents are most focused.
-
-### 3.3 Survey Sample {#survey-sample}
-
-Survey outreach was conducted through clubs, classes, and flyers with a QR code posted around IV. In total the survey collected 49 responses from UCSB students, in which there were 48 IV residents and 1 commuter. 26 of the responses (~53%) were students who owned a car and the rest of the responses (~47%) did not own a car in IV. The sample does not have data for local families and SBCC students, but it reflects IV's core UCSB student population.
+The survey consists of 22 questions on Google Forms, with mainly multiple choice and Likert-scale questions. These questions help us understand the problems that students face and solutions that may work. The survey uses strategies to increase survey retention. First, it utilizes branching in the Google Form to split the 22 total questions between car owners and pedestrians. 13 car owner specific questions go in one branch and 6 go in the other branch. Both branches join together for the demographic questions. Related Likert-scale questions are grouped together to make questions less confusing. The survey also uses a strategy to place the most important information at the top to increase survey retention and get the important data when respondents are most focused.
 
 ### 3.4 Car Owner vs. Pedestrian Survey Findings {#survey-analysis}
 
@@ -176,8 +168,6 @@ Surveyed pedestrians reported that parking congestion is a hazard which affects 
 
   </TabItem>
 </Tabs>
-
-### 3.5 Key Takeaways {#key-takeaways}
 
 The survey shows a difference between what car owners and pedestrians experience and prioritize. Student drivers face difficulty and frustration finding parking spaces and agree with solutions that tend to expand parking access and not add restrictions. They like solutions such as new overnight campus permits (88.4% agree) rather than setting up time limits (76.9% disagree). Pedestrians feel the effects and the safety hazards (73.9%) that parking congestion has caused. They do not mind restrictive measures such as limiting parking permits to 1 to 2 per household (52.3%). Since enforcement and more restrictive measures would face pushback from car owners, Isla Vista needs a mixed approach that expands overnight campus parking and includes curbside management that funds transit alternatives.
 
