@@ -48,7 +48,7 @@ const sidebars = {
       items: [
         {type: 'link', label: '3.1 - Survey Objectives amd Sample', href: `${PAPER}#survey-objectives`, className: 'sidebar-subitem'},
         {type: 'link', label: '3.2 - Survey Design', href: `${PAPER}#survey-design`, className: 'sidebar-subitem'},
-        {type: 'link', label: '3.4 - Car Owner vs. Pedestrian Survey Findings', href: `${PAPER}#survey-analysis`, className: 'sidebar-subitem'},
+        {type: 'link', label: '3.3 - Car Owner vs. Pedestrian Survey Findings', href: `${PAPER}#survey-analysis`, className: 'sidebar-subitem'},
       ],
     },
     {
