@@ -135,7 +135,7 @@ The survey consists of 22 questions on Google Forms, with mainly multiple choice
 <Tabs>
   <TabItem value="car-owners" label="Car Owners" default>
 
-Surveyed student car owners reported consistent parking issues and showed preferences among proposed solutions.
+Surveyed student car owners reported consistent parking issues and showed preferences among proposed solutions:
 
 - 48% of the student car owners rely on street parking, and 69.2% of the respondents spend more than 10 minutes searching for a spot, including 11.5% of all car owners who spend 30+ minutes (Fig. 6).
 - 65.4% always or often avoid driving because they are concerned about losing their spot.
@@ -169,7 +169,7 @@ Surveyed pedestrians reported that parking congestion is a hazard which affects 
   </TabItem>
 </Tabs>
 
-The survey shows a difference between what car owners and pedestrians experience and prioritize. Student drivers face difficulty and frustration finding parking spaces and agree with solutions that tend to expand parking access and not add restrictions. They like solutions such as new overnight campus permits (88.4% agree) rather than setting up time limits (76.9% disagree). Pedestrians feel the effects and the safety hazards (73.9%) that parking congestion has caused. They do not mind restrictive measures such as limiting parking permits to 1 to 2 per household (52.3%). Since enforcement and more restrictive measures would face pushback from car owners, Isla Vista needs a mixed approach that expands overnight campus parking and includes curbside management that funds transit alternatives.
+The survey shows a difference between what car owners and pedestrians experience and prioritize. Student drivers face difficulty and frustration finding parking spaces and agree with solutions that tend to expand parking access and not add restrictions. Because students spend long periods of time searching for a spot, they may avoid driving to keep their spot (65.4%), which may be why 34.6% of drivers resort to illegal parking. As a result, they like solutions such as new overnight campus permits (88.4% agree) rather than setting up time limits (76.9% disagree). Pedestrians feel the effects and the safety hazards (73.9%) that parking congestion has caused. They do not mind restrictive measures such as limiting parking permits to 1 to 2 per household (52.3%). Furthermore, 30.4% already avoid bringing a car because parking is too difficult and permits are too expensive, showing that parking congestion stops some students from driving and increases the need for reliable transit options. Since enforcement and more restrictive measures would face pushback from car owners, Isla Vista needs a mixed approach that expands overnight campus parking and includes curbside management that funds transit alternatives.
 
 ## 4. Solution: The Isla Vista Mobility District {#solution-ivmd}
 
